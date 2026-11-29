@@ -1,0 +1,41 @@
+Source: https://docs.google.com/document/d/19SX4VftxYrd1nPtFFA2qFpI5LLy6c0oM2izHDIsBoQI/edit
+Retrieved: November 17, 2026
+Plain-text snapshot; original layout is in the local PDF exports.
+
+﻿Bright Owusu (G00457549)
+SecAI+ Lab 5 
+University AI Governance Plan
+1. EU AI Act risk classifications
+Admissions applicant ranking (High) — Ranking materially influences access to education, an admissions use covered by Article 6(2) and Annex III, point 3(a).
+Library-hours chatbot (Limited) — The chatbot interacts directly with users, so Article 50(1) requires that users be informed they are interacting with AI unless that is obvious in context.
+Campus email spam filter (Minimal) — Routine spam filtering falls in the European Commission’s minimal-risk category because its intended use is to identify unwanted email.
+Student social scoring (Unacceptable) — Article 5(1)(c) prohibits scoring students’ social behavior over time when the score restricts privileges in an unrelated context or imposes unjustified or disproportionate restrictions.
+EU AI Act · Articles 5, 6, and 50 and Annex III
+European Commission · AI Act risk categories
+2. NIST AI RMF actions for admissions ranking
+Govern
+Assign the admissions director as accountable owner and require written approval from Admissions, Privacy, IT Security, and Accessibility before deployment or a material change.
+Maintain an inventory entry and risk register listing the tool version, data sources, responsible owners, and approval status.
+Map
+Document where the ranking enters the admissions workflow and require trained staff to consider the full application and retain final decision authority.
+Trace applicant data from intake through vendor processing and deletion, and consult admissions and accessibility staff about proxy bias, missing data, and barriers for applicants.
+Measure
+Before launch, test a representative holdout set against independent reviewers using the same admissions rubric and record rank disagreements and erroneous low rankings.
+Check error and selection-rate differences across groups where lawful and statistically reliable, and set review thresholds before the pilot.
+Manage
+Monitor disparities, drift, and overrides each admissions cycle. Suspend the tool and return to manual review when a threshold is breached or a serious incident occurs.
+Give applicants a route to request human reconsideration, re-review affected applications, and require documented corrective action and revalidation before restart.
+NIST · AI Risk Management Framework Core
+3. Faculty and staff AI acceptable-use policy
+Proposed university policy for teaching and administrative work.
+Approved tools
+Use university-approved tools and accounts only for authorized work. Check the approved tools list for permitted uses and data. Get Privacy and IT Security approval before expanding use.
+Prohibited data
+Never enter credentials into AI tools. Keep FERPA-protected records, including grades, identifiable coursework, and accommodations, out of public or unapproved tools. Use only the minimum restricted data in a workflow explicitly approved for that data.
+Human review
+Verify facts, citations, and calculations and check for bias before using or sharing output. A qualified employee must independently review and take responsibility for decisions affecting individuals.
+Disclosure
+Disclose material AI assistance in university work. Name the tool and explain its role. Label university chatbots and provide a way to reach a person.
+Incident reporting
+Stop the affected use and immediately report suspected exposure, harmful output, or unauthorized use to IT Security. Notify Privacy or the Registrar if student records may be involved. Preserve the tool name, time, and relevant evidence in a secure channel.
+U.S. Department of Education · FERPA
