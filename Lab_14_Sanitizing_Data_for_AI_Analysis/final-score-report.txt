@@ -1,0 +1,57 @@
+Browser tab: 2, Title: "Detailed Score Report", URL: "https://labclient.labondemand.com/Instructions/ExamResult/8e8dc43d-6c15-4f69-ab41-416e191fce42".
+1 AXWebArea Detailed Score Report, URL: labclient.labondemand.com/Instructions/ExamResult/8e8dc43d-6c15-4f69-ab41-416e191fce42
+	2 text 3.2.5: Live Lab: Sanitize Data for AI Analysis
+	3 text SecAI+ (Exam CY0-001) - PROD
+	4 container
+		5 text Duration:  12 minutes, 15 seconds
+	6 container progressBar
+		7 image
+		8 text 10/10
+	9 text Congratulations, you passed!
+	10 button Print/Export
+		11 text ꁆ
+		12 text Print/Export
+	13 container
+		14 text Group 1 Score: 4/4, 100%
+	15 text ꀦ
+	16 text Score: 1
+	17 text What is the primary purpose of sanitizing data before using it with AI models?
+	18 radio button (disabled, settable, integer) Description: To reduce the file size of datasets, Value: 0, ID: q408398a541782g71034i0
+	19 radio button (disabled, settable, integer) Description: To ensure AI outputs are reliable, accurate, and safe, Value: 1, ID: q408398a541783g71034i0
+	20 radio button (disabled, settable, integer) Description: To make data processing faster, Value: 0, ID: q408398a541784g71034i0
+	21 radio button (disabled, settable, integer) Description: To comply with software licensing requirements, Value: 0, ID: q408398a541785g71034i0
+	22 text Correct!
+	23 text ꀦ
+	24 text Score: 1
+	25 text What was the key lesson demonstrated when comparing AI responses to dirty vs. clean data?
+	26 radio button (disabled, settable, integer) Description: AI models cannot process CSV files effectively, Value: 0, ID: q408399a541786g71034i0
+	27 radio button (disabled, settable, integer) Description: The quality of an AI respsonse is only as good as the data it's given, Value: 1, ID: q408399a541787g71034i0
+	28 radio button (disabled, settable, integer) Description: Manual cleaning is always superior to automated cleaning, Value: 0, ID: q408399a541788g71034i0
+	29 radio button (disabled, settable, integer) Description: Clean data eliminates the need for prompt engineering, Value: 0, ID: q408399a541789g71034i0
+	30 text Correct!
+	31 text ꀦ
+	32 text Score: 1
+	33 text What is the Open-WebUI Knowledge Store used for?
+	34 radio button (disabled, settable, integer) Description: To store AI model training algorithms, Value: 0, ID: q408400a541790g71034i0
+	35 radio button (disabled, settable, integer) Description: To upload documents or datasets for the model to reference in chats, Value: 1, ID: q408400a541791g71034i0
+	36 radio button (disabled, settable, integer) Description: To backup cleaned data to the cloud, Value: 0, ID: q408400a541792g71034i0
+	37 radio button (disabled, settable, integer) Description: To create visualizations of data quality metrics, Value: 0, ID: q408400a541793g71034i0
+	38 text Correct!
+	39 text ꀦ
+	40 text Score: 1
+	41 text Why is consistent formatting (grammar, capitalization, punctuation) essential for AI datasets?
+	42 radio button (disabled, settable, integer) Description: It makes the dataset look more professional, Value: 0, ID: q408401a541794g71034i0
+	43 radio button (disabled, settable, integer) Description: It reduces file size, Value: 0, ID: q408401a541795g71034i0
+	44 radio button (disabled, settable, integer) Description: It increases accuracy and reduces confusion, preventing duplicate or incomplete results, Value: 1, ID: q408401a541796g71034i0
+	45 radio button (disabled, settable, integer) Description: It is required by law for data compliance, Value: 0, ID: q408401a541797g71034i0
+	46 text Correct!
+	47 text ꀦ
+	48 text Score: 3
+	49 text Check Prompts 1
+	50 text Prompts Validated!
+	51 text ꀦ
+	52 text Score: 3
+	53 text Check Prompts 2
+	54 text Prompts Validated!
+
+The focused UI element is 1 AXWebArea Detailed Score Report, URL: labclient.labondemand.com/Instructions/ExamResult/8e8dc43d-6c15-4f69-ab41-416e191fce42
