@@ -1,0 +1,53 @@
+Browser tab: 3, Title: "Detailed Score Report", URL: "https://labclient.labondemand.com/Instructions/ExamResult/c5391a43-de74-452d-b91a-7721916f0319".
+1 AXWebArea Detailed Score Report, URL: labclient.labondemand.com/Instructions/ExamResult/c5391a43-de74-452d-b91a-7721916f0319
+	2 text 3.3.6: Live Lab: Analyze Logs with AI
+	3 text SecAI+ (Exam CY0-001) - PROD
+	4 container
+		5 text Duration:  57 minutes, 57 seconds
+	6 container progressBar
+		7 image
+		8 text 10/10
+	9 text Congratulations, you passed!
+	10 button Print/Export
+		11 text ꁆ
+		12 text Print/Export
+	13 container
+		14 text Group 1 Score: 4/4, 100%
+	15 text ꀦ
+	16 text Score: 1
+	17 text What is the primary purpose of using Model Context Protocol (MCP) when integrating AI with system logs?
+	18 radio button (disabled, settable, integer) Description: To allow AI models to have unrestricted access to all system files for better analysis, Value: 0, ID: q423297a553027g73753i0
+	19 radio button (disabled, settable, integer) Description: To provide a controlled, validated interface that limits AI access to specific data sources, Value: 1, ID: q423297a553028g73753i0
+	20 radio button (disabled, settable, integer) Description: To encrypt log files before they are analyzed by AI models, Value: 0, ID: q423297a553029g73753i0
+	21 radio button (disabled, settable, integer) Description: To automatically filter out sensitive information from logs before AI processing, Value: 0, ID: q423297a553030g73753i0
+	22 text Correct!
+	23 text ꀦ
+	24 text Score: 1
+	25 text What happens when an AI client submits a malformed request to an MCP server?
+	26 radio button (disabled, settable, integer) Description: The MCP server attempts to interpret the request and returns approximate results, Value: 0, ID: q423298a553031g73753i0
+	27 radio button (disabled, settable, integer) Description: The request is automatically corrected and processed, Value: 0, ID: q423298a553032g73753i0
+	28 radio button (disabled, settable, integer) Description: The MCP server rejects the request with a validation error, Value: 1, ID: q423298a553033g73753i0
+	29 radio button (disabled, settable, integer) Description: The AI is granted temporary elevated privileges to complete the request, Value: 0, ID: q423298a553034g73753i0
+	30 text Correct!
+	31 text ꀦ
+	32 text Score: 1
+	33 text What is the division of labor between the MCP tool and the AI model?
+	34 radio button (disabled, settable, integer) Description: The MCP tool analyzes logs while the AI retrieves them, Value: 0, ID: q423299a553035g73753i0
+	35 radio button (disabled, settable, integer) Description: The MCP tool retrieves trusted data while the AI adds context and analysis, Value: 1, ID: q423299a553036g73753i0
+	36 radio button (disabled, settable, integer) Description: Both the MCP tool and AI perform identical functions for redundancy, Value: 0, ID: q423299a553037g73753i0
+	37 radio button (disabled, settable, integer) Description: The MCP tool modifies logs while the AI validates the changes, Value: 0, ID: q423299a553038g73753i0
+	38 text Correct!
+	39 text ꀦ
+	40 text Score: 1
+	41 text What was demonstrated when the AI was asked to analyze logs WITHOUT the MCPO proxy tool loaded?
+	42 radio button (disabled, settable, integer) Description: The AI successfully accessed logs through alternative methods, Value: 0, ID: q423300a553039g73753i0
+	43 radio button (disabled, settable, integer) Value: 1, ID: q423300a553040g73753i0, Description: The AI had no visibility into system logs and could only respond with general knowledge or assumptions
+	44 radio button (disabled, settable, integer) Description: The AI automatically loaded the necessary tools, Value: 0, ID: q423300a553041g73753i0
+	45 radio button (disabled, settable, integer) Description: The system blocked the request for security reasons, Value: 0, ID: q423300a553042g73753i0
+	46 text Correct!
+	47 text ꀦ
+	48 text Score: 6
+	49 text Check Prompts 2
+	50 text Correct!
+
+The focused UI element is 1 AXWebArea Detailed Score Report, URL: labclient.labondemand.com/Instructions/ExamResult/c5391a43-de74-452d-b91a-7721916f0319
