@@ -64,9 +64,7 @@ The example string was split into `Gr`, `@m`, `bl`, `1`, `ng`, `!`, `202`, and `
 
 ### Tokenizer evidence
 
-![English sentence](docs/images/b1-english.jpg)
 
-![Python code](docs/images/b2-python.jpg)
 
 ![Example string](docs/images/b3-rare-string.jpg)
 

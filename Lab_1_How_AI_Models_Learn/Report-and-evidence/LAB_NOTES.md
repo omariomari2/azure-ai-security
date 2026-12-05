@@ -75,11 +75,9 @@ I opened the [OpenAI Tokenizer](https://platform.openai.com/tokenizer) and used 
 
 For the English sentence, I observed seven tokens for 36 characters. The display separated the sentence into familiar word units and a final punctuation token. I noted that spaces can form part of tokens, so token boundaries should not be equated with isolated dictionary words.
 
-![English sentence tokenization](docs/images/b1-english.jpg)
 
 For the Python statement, I recorded six tokens for 22 characters. The display grouped some punctuation with adjacent characters. I therefore did not assume that each punctuation mark, word, or programming symbol would receive a separate token.
 
-![Python statement tokenization](docs/images/b2-python.jpg)
 
 The password-like example produced eight tokens despite containing only 14 characters. I recorded the displayed pieces as `Gr`, `@m`, `bl`, `1`, `ng`, `!`, `202`, and `6`. This short string required more tokens than either of the longer examples.
 
@@ -94,3 +92,7 @@ I found that the larger network, after additional training, represented the clea
 I treated the results as observations from three individual runs. I did not calculate averages, confidence intervals, or classification accuracy. The screenshots preserve the observed stopping points, while the settings links in the report restore configuration rather than trained weights.
 
 The tokenization exercise showed a separate constraint on language-model input: short text can still require many tokens relative to its length. Together, the exercises helped me distinguish the quality of training evidence from the representation of input text. Both affect how I interpret an AI system's behavior, although this lab did not measure a deployed cybersecurity system.
+
+## Selected evidence
+
+[View the captioned selection](../SCREENSHOTS.md). Other screenshot filenames in the running log refer to the full local record.
