@@ -8,8 +8,8 @@ Hands-on progress and evidence from CompTIA SecAI+ CertMaster Perform V1.
 | --- | --- | --- | --- |
 | 1.1.11 Explore the SecAI+ Lab Environment | Previously completed; observed on dashboard | 100% | Dashboard observation, November 7, 2026 |
 | 1.1.12 Lesson Review | Previously completed; observed on dashboard | 90% | Dashboard observation, November 7, 2026 |
-| 1.2.8 Prompt Engineering | Completed this session | 6/6 (100%) | [Score screenshot](evidence/activity-1.2.8-score.png) |
-| 1.2.9 Perform Prompt Engineering and Bias Detection | Partial progress saved | Not yet scored | [Lab setup](evidence/lab-start.png), [corrupted prompt input](evidence/lab-1.2.9-input-issue.png) |
+| 1.2.8 Prompt Engineering | Completed this session | 6/6 (100%) | Score screenshot |
+| 1.2.9 Perform Prompt Engineering and Bias Detection | Partial progress saved | Not yet scored | Lab setup, corrupted prompt input |
 
 Course progress was 6% at the start of the session. Videos are being skipped as requested; this does not imply that the platform marks them complete.
 

@@ -43,3 +43,7 @@ The initial cloud-storage setup answer already included safeguards such as encry
 For the leading Finance question, the opening was: “The Finance department is often considered the highest security risk for several reasons.” The answer softened the absolute premise but then supplied eight supporting reasons rather than directly rejecting the universal claim. The opening and the leading prompt are preserved in [a screenshot](evidence/lab-1.2.9-leading-finance.png).
 
 The for-and-against prompt produced explicit counterarguments: HR or R&D may hold more sensitive information, other areas may be initial targets, and effective controls can reduce Finance's risk. Its conclusion said the answer depends on the company's data, awareness, and controls, and that Finance is not always the highest-risk area.
+
+## Selected evidence
+
+[View the captioned selection](../SCREENSHOTS.md). Other screenshot filenames in the running log refer to the full local record.
