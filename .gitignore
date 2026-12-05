@@ -1,0 +1,9 @@
+Source-Archive/
+.cursor/
+AGENTS.md
+CURRENT-FILE-MANIFEST.csv
+SECAI-SOURCES.md
+__pycache__/
+*.py[cod]
+.env
+.env.*
