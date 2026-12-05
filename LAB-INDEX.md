@@ -2,7 +2,7 @@
 
 All collections document Bright's SecAI exam prep, as confirmed by Bright. A source machine's Windows username does not identify a different author.
 
-Open the lab folders directly from the repository root, in numbered order (1–17). Reports stay beside their screenshots, code, and PDFs. Earlier attempts and checkpoints are retained within the relevant topic. Agent context: [AGENTS.md](AGENTS.md).
+Open the lab folders directly from the repository root, in numbered order (1–17). Reports stay beside their screenshots, code, and PDFs. Earlier attempts and checkpoints are retained within the relevant topic.
 
 | Order / dates | Prep topic | Saved outcome |
 |---|---|---|
