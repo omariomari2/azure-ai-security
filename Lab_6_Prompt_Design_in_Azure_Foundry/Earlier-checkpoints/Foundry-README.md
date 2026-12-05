@@ -87,4 +87,4 @@ I corrected the policy conflict by removing the optional Application Insights de
 - [Microsoft Learn, Monitor model deployments in Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/monitor-models)
 - [Microsoft Learn, Monitor AI agents with Application Insights](https://learn.microsoft.com/en-us/azure/azure-monitor/app/agents-view)
 
-[Lab 1.2.14 — Prompt Design and Optimization](prompt-design-and-optimization.md)
+[Lab 1.2.14 — Prompt Design and Optimization](../prompt-design-and-optimization.md)
