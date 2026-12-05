@@ -10,7 +10,7 @@ python -m unittest discover -s Lab3 -v
 python Lab3/demo.py
 ```
 
-Run from the repository root. See [measured results](evidence/results.md), [threat model](THREAT_MODEL.md), [editable diagram](architecture.mmd), and [diagram image](architecture.png). `gramhelp.py` implements controls; `test_gramhelp.py` checks legitimate and adversarial paths; `fixtures/` contains synthetic source documents. `PLAN.md` records scope and implementation progress.
+Run from the repository root. See [measured results](evidence/results.md), [threat model](THREAT_MODEL.md), [editable diagram](architecture.mmd), and [diagram image](../Report-code-and-evidence/architecture.png). `gramhelp.py` implements controls; `test_gramhelp.py` checks legitimate and adversarial paths; `fixtures/` contains synthetic source documents. `PLAN.md` records scope and implementation progress.
 
 ## What the implementation demonstrates
 - Authenticated-subject checks prevent a student's balance request from targeting another student.

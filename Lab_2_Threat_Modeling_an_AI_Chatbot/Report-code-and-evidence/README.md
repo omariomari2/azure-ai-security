@@ -25,3 +25,7 @@ There is no LLM, embedding index, PDF parser, live API or authentication server.
 The [submission is maintained in Google Docs](https://docs.google.com/document/d/1bS9dOAbAj8PoKHydCnXIOeG6lfAIMDQNfWzDU0Dty-Q/edit). A visually checked export formatted in Times New Roman, 12 pt, with double spacing and plain tables is in [submission.pdf](submission.pdf). No real university policy or student information is included.
 
 The optional `render_architecture.py` authoring utility requires Pillow and Arial fonts at the Windows paths in the script; the checked-in PNG and Mermaid source can be used without it. Runtime and tests remain standard-library only.
+
+## Selected evidence
+
+[View the captioned selection](../SCREENSHOTS.md). Other screenshot filenames in the running log refer to the full local record.
